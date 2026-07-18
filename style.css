@@ -1,0 +1,283 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #cfcfcf;
+    overflow-x: hidden;
+}
+
+
+.header {
+    background-color: #4da6ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    gap: 20px;
+}
+
+
+.img1 {
+    width: min(500px, 70vw);
+    height: auto;
+}
+
+
+.header-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+.header-links a {
+    color: white;
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 22px;
+}
+
+
+.header-links a:hover {
+    background-color: #9accff;
+}
+
+
+.header-links button {
+    background-color: #ee626b;
+    color: white;
+    border: none;
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+.header-links button:hover {
+    color: #9accff;
+}
+
+
+
+.comfortaa-uniquifier {
+    font-family: "Comfortaa", sans-serif;
+}
+
+
+
+
+.home-page {
+    background-color: #4da6ff;
+    border-radius: 0 0 150px 150px;
+    padding: 20px 5%;
+}
+
+
+.home,
+.home2,
+.home3 {
+    color: white;
+    text-align: center;
+}
+
+
+.home {
+    font-size: clamp(25px, 5vw, 50px);
+}
+
+
+.home2 {
+    font-size: clamp(25px, 5vw, 60px);
+}
+
+
+.home3 {
+    font-size: clamp(18px, 3vw, 40px);
+}
+
+
+.home3 h3 {
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+
+.img {
+    width: min(1100px, 95%);
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 150px;
+}
+
+
+
+.home3 input {
+    border: none;
+    outline: none;
+    font-size: clamp(18px, 3vw, 35px);
+    padding: 20px;
+    border-radius: 50px;
+    width: min(500px, 80%);
+}
+
+
+.home3 button {
+    background-color: #ee626b;
+    color: white;
+    border: none;
+    font-size: clamp(20px, 3vw, 45px);
+    padding: 20px 40px;
+    border-radius: 65px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+
+.home3 button:hover {
+    background-color: #9accff;
+}
+
+
+
+.trending-page {
+    padding: 20px 5%;
+}
+
+
+.Trending {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.Trending h1,
+.trending-page h1 {
+    font-size: clamp(30px, 5vw, 50px);
+}
+
+
+
+.btn button {
+    background-color: #ee626b;
+    color: white;
+    border: none;
+    font-size: clamp(20px, 3vw, 50px);
+    padding: 15px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+.btn button:hover {
+    background-color: #9accff;
+}
+
+
+
+.trending-games {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.card img {
+    width: min(600px, 90vw);
+    height: auto;
+    display: block;
+    border-radius: 50px 50px 0 0;
+}
+
+
+
+.card-info {
+    width: min(600px, 90vw);
+    min-height: 200px;
+    background-color: #8da0b3;
+    border-radius: 0 0 50px 50px;
+}
+
+
+.card-info h1 {
+    font-size: clamp(25px, 4vw, 55px);
+    margin: 0;
+    padding: 20px 10px;
+}
+
+
+.card-info h2 {
+    font-size: clamp(18px, 3vw, 30px);
+    margin: 0;
+    padding: 10px;
+}
+
+
+
+@media (max-width:768px) {
+
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .header-links {
+        justify-content: center;
+    }
+
+
+    .header-links button {
+        font-size: 20px;
+    }
+
+
+    .home-page {
+        border-radius: 0 0 70px 70px;
+    }
+
+
+    .img {
+        border-radius: 50px;
+    }
+
+
+    .home3 input {
+        display: block;
+        margin: 20px auto;
+        width: 95%;
+    }
+
+
+    .home3 button {
+        display: block;
+        margin: 20px auto;
+    }
+
+
+    .Trending {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .trending-games {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .card img,
+    .card-info {
+        width: 95vw;
+    }
+
+}
